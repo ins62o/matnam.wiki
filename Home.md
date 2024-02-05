@@ -1,4 +1,6 @@
-![Logo](https://github.com/inseongei/matnam/assets/87432361/d5b43496-7b06-4717-9fd4-9ea16987618a)
+
+![Logo](https://github.com/inseongei/matnam/assets/87432361/2e3da54d-407d-41c9-9e6a-b74f118169cf)
+
 
 | 종류 | README |
 | ------ | ------ |
